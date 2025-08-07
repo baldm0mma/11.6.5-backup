@@ -1,0 +1,17 @@
+## CI Migration Handoff - Continue Phase 7
+
+I'm continuing a CI migration backport from release-12.0.3 to release-11.6.4. 
+
+**Current Status**: 5 of 7 phases complete. Phase 6 resolved 4 critical CI issues using a proven "wholesale migration methodology" that discovered the key principle: CI workflows and configuration files must be migrated together as atomic units.
+
+**Ready for Phase 7**: Go version update (1.24.4 → 1.24.5) + ARM/v7 build validation. User mentioned there are currently failing CI workflows that need systematic resolution.
+
+**Context**: 
+- Branch: baldm0mma/migrate_11.6.4
+- Working directory: /Users/jevforsberg/go/src/github.com/grafana/grafana
+- User prefers terminal commands via tool, atomic commits, direct communication
+- Complete documentation exists at workspace root (migration_status.md, etc.)
+
+**Next Steps**: Start with Go version update across 31 files (reference commit 3574f03e54), then systematically address remaining CI failures using the proven wholesale migration approach.
+
+Please read next_claude_prompt.md and migration_status.md for complete context and continue with Phase 7. 
